@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SevaFix Jaipur — Coming Soon | Electrician & Plumber Services</title>
+  <meta name="description" content="SevaFix Jaipur - जयपुर में भरोसेमंद इलेक्ट्रीशियन और प्लंबर सर्विस जल्द आ रही है।" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #0b4628 0%, #146c3e 100%);
+      color: #ffffff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      text-align: center;
+    }
+    .container {
+      background: #ffffff;
+      color: #1f2937;
+      max-width: 460px;
+      width: 100%;
+      padding: 32px 24px;
+      border-radius: 24px;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.25);
+      border-top: 8px solid #f7b500;
+    }
+    .logo-box {
+      width: 115px;
+      height: 115px;
+      margin: 0 auto 16px;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 6px 16px rgba(247, 181, 0, 0.35);
+      background: #f7b500;
+    }
+    .logo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .badge {
+      display: inline-block;
+      background: #fef3c7;
+      color: #92400e;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 6px 14px;
+      border-radius: 50px;
+      margin-bottom: 12px;
+      letter-spacing: 0.5px;
+    }
+    h1 {
+      font-size: 28px;
+      color: #0b4628;
+      margin-bottom: 6px;
+    }
+    h1 span { color: #e69d00; }
+    .tagline {
+      font-size: 15px;
+      color: #4b5563;
+      margin-bottom: 18px;
+      font-weight: 600;
+    }
+    .services {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .service-pill {
+      background: #ecfdf5;
+      color: #0b4628;
+      border: 1px solid #a7f3d0;
+      padding: 8px 14px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .desc {
+      font-size: 14px;
+      color: #374151;
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+    .btn-group {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .btn {
+      display: block;
+      text-decoration: none;
+      padding: 14px 18px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 15px;
+      transition: transform 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-wa {
+      background: #0b4628;
+      color: #ffffff;
+    }
+    .btn-call {
+      background: #f7b500;
+      color: #111827;
+    }
+    .footer {
+      margin-top: 22px;
+      font-size: 12px;
+      color: #6b7280;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo-box">
+      <img src="logo.png" alt="SevaFix Logo" />
+    </div>
+
+    <div class="badge">🚀 COMING SOON IN JAIPUR • जल्द आ रहा है</div>
+    <h1>Seva<span>Fix</span></h1>
+    <p class="tagline">Electrician, Plumber & More • जयपुर</p>
+
+    <div class="services">
+      <div class="service-pill">⚡ इलेक्ट्रीशियन सर्विस</div>
+      <div class="service-pill">🔧 प्लंबर सर्विस</div>
+    </div>
+
+    <p class="desc">
+      अब <strong>जयपुर</strong> में आपकी हर घरेलू बिजली और प्लंबिंग समस्या के तेज़, भरोसेमंद और किफ़ायती समाधान के साथ हम बहुत जल्द आ रहे हैं।
+    </p>
+
+    <div class="btn-group">
+      <a class="btn btn-wa" href="https://wa.me.">
+        💬 WhatsApp पर संपर्क करें
+      </a>
+      <a class="btn btn-call" href="tel:+918852882498">
+        📞 कॉल करें: 88528 82498
+      </a>
+    </div>
+
+    <div class="footer">
+      © 2026 SevaFix.in • Jaipur, Rajasthan
+    </div>
+  </div>
+</body>
+</html>
